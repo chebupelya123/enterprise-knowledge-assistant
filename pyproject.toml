@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-knowledge-assistant"
+version = "0.1.0"
+description = "Enterprise Knowledge Assistant with RAG and AI Agents"
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic-settings>=2.0",
+    "psycopg[binary]>=3.2",
+    "pgvector>=0.4",
+    "google-genai>=1.0",
+    "langgraph>=1.0,<2.0",
+    "mcp>=2.0,<3.0",
+    "fastapi>=0.128,<1.0",
+    "uvicorn>=0.31,<1.0",
+    "sentence-transformers>=6.0",
+    "transformers>=5.0",
+    "pypdf>=7.0",
+    "numpy>=2.0",
+]
+
+[project.scripts]
+knowledge-assistant-api = "knowledge_assistant.api.run:main"
+knowledge-assistant-mcp = "knowledge_assistant.mcp_server:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+"knowledge_assistant.api" = ["static/*"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

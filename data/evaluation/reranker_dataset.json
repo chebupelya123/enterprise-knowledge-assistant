@@ -1,0 +1,147 @@
+[
+  {
+    "query": "How many days of annual vacation do employees receive?",
+    "positive": "# Vacation Policy\n\nDocument ID: HR-001\nCategory: Human Resources\nDepartment: HR\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Purpose\nThis policy describes the rules for annual paid leave at Northstar Technologies. ## 2. Annual Leave Entitlement\n- Full-time employees receive 20 working days of annual paid leave per calendar year. - Employees working less than one full calendar year receive a prorated allowance. - Unused annual leave may be carried over up to a maximum of 5 working days.",
+    "negative": "Компас Команда — Совместное планирование групповых поездок. Компас API — Интеграция навигации и рекомендаций в сторонние сервисы. Финансовые показатели (условные)\nГод Выручка, млн ₽ Клиенты, тыс. 2023 180 42\n2024 265 71\n2025 390 118\nИстория компании\nИдея «Звёздного Компаса» появилась в 2018 году, когда трое друзей — инженер\nМарина Орлова, дизайнер Тимур Беккер и аналитик Игорь Савельев — пытались\nспланировать совместную поездку по десяти городам и потратили на это почти три\nнедели."
+  },
+  {
+    "query": "How many days of annual vacation do employees receive?",
+    "positive": "- Unused annual leave may be carried over up to a maximum of 5 working days. - Carried-over days must be used by March 31 of the following year. ## 3. Request Procedure\n- Employees must submit a leave request at least 10 working days before the planned leave. - Requests must be submitted through the HR Portal. - The direct manager must approve the request. - HR records approved leave in the employee system. ## 4. Exceptions\nEmergency leave requests may be submitted with shorter notice.",
+    "negative": "2. Select the equipment type and explain the business need. 3. Obtain manager approval. 4. IT checks stock and confirms fulfilment or an estimated delivery date. ## 3. Standard Processing\nA complete, approved request is normally reviewed within 3 business days. Delivery time depends on stock and location. ## 4. Repairs and Replacement\nReport malfunctioning equipment through the Service Desk. Do not attempt unauthorized hardware repairs or install unapproved components. ## 5."
+  },
+  {
+    "query": "How many days of annual vacation do employees receive?",
+    "positive": "## 4. Exceptions\nEmergency leave requests may be submitted with shorter notice. Approval depends on the manager and HR department. ## 5. Contact\nFor questions, contact the HR Department. Incremental indexing test:\nEmployees can contact HR for additional vacation information.",
+    "negative": "- Any exception to the approved budget requires written manager approval before purchase. - Personal upgrades are not reimbursable. ## 3. During the Trip\nEmployees must retain itemized receipts for eligible expenses and follow local laws and company security requirements. ## 4. After the Trip\nSubmit the expense claim within 30 calendar days after the expense, following the Business Expense Reimbursement Policy. ## 5."
+  },
+  {
+    "query": "Can employees work remotely?",
+    "positive": "# Remote Work Policy\n\nDocument ID: HR-002\nCategory: Human Resources\nDepartment: HR\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Purpose\nThis policy defines remote work conditions at Northstar Technologies. ## 2. Eligibility\n- Employees who successfully complete their probation period may apply for remote work. - Remote work requires approval from the direct manager. - Contractors must follow the conditions specified in their contracts. ## 3.",
+    "negative": "Мобильные приложения используют\nобщий кроссплатформенный слой и работают в офлайн-режиме благодаря локальному\nхранилищу карт и маршрутов. Рекомендательная система сочетает коллаборативную фильтрацию и модели,\nучитывающие контекст поездки. Модели регулярно переобучаются на обезличенных\nагрегированных данных, а результаты проходят проверку на смещения, чтобы\nпопулярные места не вытесняли менее известные, но интересные. Вымышленная компания — тестовый документ Стр."
+  },
+  {
+    "query": "Can employees work remotely?",
+    "positive": "- Contractors must follow the conditions specified in their contracts. ## 3. Working Schedule\n- Standard working hours are 09:00–18:00. - Employees must remain available during core hours from 10:00 to 16:00. - Employees must inform their manager about schedule changes. ## 4. Equipment and Security\n- Company laptops must be used for company work. - Employees must connect through the corporate VPN. - Public Wi-Fi must not be used without a secure VPN connection. ## 5.",
+    "negative": "# New Employee Onboarding Guide\n\nDocument ID: HR-004\nCategory: Human Resources\nDepartment: HR\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Before the First Day\nHR creates the employee record and coordinates with the hiring manager. The manager submits required IT access and equipment requests. ## 2. First Day\n- Meet the manager and team. - Review the employee handbook and relevant policies. - Receive the company-managed laptop, if assigned. - Complete account activation and MFA setup."
+  },
+  {
+    "query": "How should employees configure a VPN connection?",
+    "positive": "# Corporate VPN Setup Guide\n\nDocument ID: IT-003\nCategory: IT Support\nDepartment: IT\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Purpose\nThis guide describes the approved process for connecting to Northstar Technologies' internal network remotely. ## 2. Before You Connect\n- Use a company-managed laptop. - Confirm that your corporate account is active. - Ensure MFA is configured. - Install the VPN client provided through the IT software portal. ## 3. Connection Steps\n1.",
+    "negative": "# IT Access Guide\n\nDocument ID: IT-001\nCategory: IT Support\nDepartment: IT\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Purpose\nThis document explains how employees obtain access to corporate IT systems. ## 2. Access Request\n- Employees must submit an access request through the IT Service Desk. - The request must include the employee name, department and required system. - The direct manager must approve access requests. - IT Support processes approved requests within 2 business days. ## 3."
+  },
+  {
+    "query": "How should employees configure a VPN connection?",
+    "positive": "- Install the VPN client provided through the IT software portal. ## 3. Connection Steps\n1. Open the approved VPN client. 2. Enter the company VPN gateway address shown in the IT Portal. 3. Sign in using your corporate account. 4. Complete the MFA challenge. 5. Confirm that the client reports a connected status. The gateway address is intentionally maintained in the authenticated IT Portal and is not reproduced in this public training document. ## 4.",
+    "negative": "## 3. Lost Device\nReport a lost or stolen company device immediately. IT Security may revoke sessions, disable access, or initiate remote device protection. ## 4. Confidentiality\nDo not discuss incident details in public channels or with people who are not involved in the response. ## 5. Follow-up\nIT Security coordinates containment, investigation, recovery and lessons learned. Employees must preserve relevant evidence and follow response instructions."
+  },
+  {
+    "query": "What are the company password security requirements?",
+    "positive": "# Password and Account Security Standard\n\nDocument ID: IT-002\nCategory: Information Security\nDepartment: IT Security\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Password Requirements\n- Passwords must contain at least 14 characters. - Passwords must not contain the employee's name or company email address. - Passwords must not be reused across corporate and personal services. - Passwords must not be shared with colleagues or support staff. ## 2.",
+    "negative": "Do not attempt unauthorized hardware repairs or install unapproved components. ## 5. Return of Equipment\nEmployees must return company equipment when requested by IT or when their employment or contract ends. The manager coordinates the return with IT."
+  },
+  {
+    "query": "What are the company password security requirements?",
+    "positive": "- Passwords must not be shared with colleagues or support staff. ## 2. Multi-Factor Authentication\nMFA is mandatory for email, source control, VPN and administrative systems. Approved methods are an authenticator application or a hardware security key. ## 3. Suspected Compromise\nIf an employee suspects that credentials have been exposed, they must:\n1. Change the affected password immediately, if possible. 2. Report the incident to the IT Service Desk. 3. Follow instructions from IT Security.",
+    "negative": "Мобильные приложения используют\nобщий кроссплатформенный слой и работают в офлайн-режиме благодаря локальному\nхранилищу карт и маршрутов. Рекомендательная система сочетает коллаборативную фильтрацию и модели,\nучитывающие контекст поездки. Модели регулярно переобучаются на обезличенных\nагрегированных данных, а результаты проходят проверку на смещения, чтобы\nпопулярные места не вытесняли менее известные, но интересные. Вымышленная компания — тестовый документ Стр."
+  },
+  {
+    "query": "What are the company password security requirements?",
+    "positive": "2. Report the incident to the IT Service Desk. 3. Follow instructions from IT Security. ## 4. Support\nIT Support will never ask an employee to disclose their password or one-time authentication code.",
+    "negative": "# Company Equipment Request Procedure\n\nDocument ID: IT-005\nCategory: IT Support\nDepartment: IT Operations\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Standard Equipment\nEligible employees may request a company-managed laptop, monitor, keyboard, mouse or approved accessories required for their role. ## 2. Request Process\n1. Submit an Equipment Request in the IT Service Desk portal. 2. Select the equipment type and explain the business need. 3. Obtain manager approval. 4."
+  },
+  {
+    "query": "How do employees request new equipment?",
+    "positive": "# Company Equipment Request Procedure\n\nDocument ID: IT-005\nCategory: IT Support\nDepartment: IT Operations\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Standard Equipment\nEligible employees may request a company-managed laptop, monitor, keyboard, mouse or approved accessories required for their role. ## 2. Request Process\n1. Submit an Equipment Request in the IT Service Desk portal. 2. Select the equipment type and explain the business need. 3. Obtain manager approval. 4.",
+    "negative": "• Экспериментирование. Небольшие итерации, быстрые проверки гипотез и\nспокойное отношение к ошибкам. Продукты подробнее\nКомпас Маршрут — основной продукт для индивидуальных путешественников. Пользователь указывает даты, бюджет, интересы и темп отдыха, а система формирует\nнесколько вариантов маршрута с учётом расстояний, сезонности, часов работы музеев\nи вероятной загруженности. Каждый вариант можно редактировать перетаскиванием,\nа изменения пересчитываются за секунды."
+  },
+  {
+    "query": "How do employees request new equipment?",
+    "positive": "2. Select the equipment type and explain the business need. 3. Obtain manager approval. 4. IT checks stock and confirms fulfilment or an estimated delivery date. ## 3. Standard Processing\nA complete, approved request is normally reviewed within 3 business days. Delivery time depends on stock and location. ## 4. Repairs and Replacement\nReport malfunctioning equipment through the Service Desk. Do not attempt unauthorized hardware repairs or install unapproved components. ## 5.",
+    "negative": "Мобильные приложения используют\nобщий кроссплатформенный слой и работают в офлайн-режиме благодаря локальному\nхранилищу карт и маршрутов. Рекомендательная система сочетает коллаборативную фильтрацию и модели,\nучитывающие контекст поездки. Модели регулярно переобучаются на обезличенных\nагрегированных данных, а результаты проходят проверку на смещения, чтобы\nпопулярные места не вытесняли менее известные, но интересные. Вымышленная компания — тестовый документ Стр."
+  },
+  {
+    "query": "How do employees request new equipment?",
+    "positive": "Do not attempt unauthorized hardware repairs or install unapproved components. ## 5. Return of Equipment\nEmployees must return company equipment when requested by IT or when their employment or contract ends. The manager coordinates the return with IT.",
+    "negative": "## 4. Exceptions\nEmergency leave requests may be submitted with shorter notice. Approval depends on the manager and HR department. ## 5. Contact\nFor questions, contact the HR Department. Incremental indexing test:\nEmployees can contact HR for additional vacation information."
+  },
+  {
+    "query": "How are business travel expenses reimbursed?",
+    "positive": "# Business Travel Policy\n\nDocument ID: FIN-002\nCategory: Finance\nDepartment: Finance\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Booking Approval\n- Business travel must be approved by the direct manager before booking. - International travel also requires department-head approval. - Employees should use the company's approved travel booking channel. ## 2. Accommodation and Transport\n- Select reasonable options that meet business needs and the approved trip budget.",
+    "negative": "Компас Команда — Совместное планирование групповых поездок. Компас API — Интеграция навигации и рекомендаций в сторонние сервисы. Финансовые показатели (условные)\nГод Выручка, млн ₽ Клиенты, тыс. 2023 180 42\n2024 265 71\n2025 390 118\nИстория компании\nИдея «Звёздного Компаса» появилась в 2018 году, когда трое друзей — инженер\nМарина Орлова, дизайнер Тимур Беккер и аналитик Игорь Савельев — пытались\nспланировать совместную поездку по десяти городам и потратили на это почти три\nнедели."
+  },
+  {
+    "query": "How are business travel expenses reimbursed?",
+    "positive": "- Any exception to the approved budget requires written manager approval before purchase. - Personal upgrades are not reimbursable. ## 3. During the Trip\nEmployees must retain itemized receipts for eligible expenses and follow local laws and company security requirements. ## 4. After the Trip\nSubmit the expense claim within 30 calendar days after the expense, following the Business Expense Reimbursement Policy. ## 5.",
+    "negative": "Do not attempt unauthorized hardware repairs or install unapproved components. ## 5. Return of Equipment\nEmployees must return company equipment when requested by IT or when their employment or contract ends. The manager coordinates the return with IT."
+  },
+  {
+    "query": "How are business travel expenses reimbursed?",
+    "positive": "## 5. Changes and Cancellations\nNotify the travel coordinator and manager as soon as a booking must be changed or cancelled. Record any non-refundable cost and its business reason in the expense claim.",
+    "negative": "Хронология ключевых событий\nГод Событие\n2018 Появление идеи и первый прототип\n2019 Регистрация компании, публичная бета «Компас Маршрут»\n2020 Первый раунд внутренних инвестиций, команда вырастает до 18 человек\n2021 Запуск «Компас Команда» для групповых поездок\n2022 Мобильные приложения для iOS и Android, 30 тысяч активных\nпользователей\n2023 Запуск «Компас API», первые 15 партнёров\n2024 Рекомендательная система на основе машинного обучения, офис в\nЗаречье\n2025 Более 118 тысяч клиентов, 60 интеграций\n2026 Запуск офлайн-режима и голосового помощника\nМиссия, видение и ценности\nМиссия."
+  },
+  {
+    "query": "How are business travel expenses reimbursed?",
+    "positive": "# Business Expense Reimbursement Policy\n\nDocument ID: FIN-001\nCategory: Finance\nDepartment: Finance\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Eligible Expenses\nEmployees may request reimbursement for reasonable, necessary business expenses, including approved travel, client meetings and required work supplies. ## 2. Submission Requirements\n- Submit claims through the Finance Portal within 30 calendar days of the purchase.",
+    "negative": "- The employee must also register the absence in the HR Portal. - If the employee cannot access the portal, the manager may notify HR on their behalf. ## 3. Supporting Documents\n- If an absence lasts more than 2 consecutive working days, the employee must provide supporting medical documentation to HR. - Documentation should be submitted through the secure HR Portal. - Medical details must not be shared in public team channels. ## 4."
+  },
+  {
+    "query": "How are business travel expenses reimbursed?",
+    "positive": "- Attach an itemized receipt showing the date, supplier, items and total. - Include the business purpose and project or cost-center code. - Expenses in a foreign currency must include the transaction currency and amount. ## 3. Approval\nThe employee's manager reviews the business purpose. Finance verifies documentation and policy compliance. Claims above USD 500 require an additional department-head approval. ## 4.",
+    "negative": "Routing Questions\n- Annual leave, sick leave and onboarding questions: Human Resources. - Account access, VPN and equipment issues: IT Service Desk. - Expense claims, travel reimbursement and payslips: Finance or Payroll. - Suspected security incidents: IT Security. ## 4. Privacy\nThe names and reserved `.invalid` email addresses are fictional placeholders. Do not replace them with real personal information in the training corpus."
+  },
+  {
+    "query": "How are business travel expenses reimbursed?",
+    "positive": "Claims above USD 500 require an additional department-head approval. ## 4. Exclusions\nPersonal purchases, fines, alcohol, and expenses without a documented business purpose are not reimbursable under this policy. ## 5. Processing\nComplete claims are normally reviewed within 5 business days. Approved reimbursements are included in the next available payment cycle.",
+    "negative": "It must not be treated as a real employee directory. ## 2. Fictional Teams\n- Maya Chen — HR Manager — Human Resources — maya.chen@example.invalid\n- Daniel Reed — IT Support Lead — IT Operations — daniel.reed@example.invalid\n- Sofia Patel — Finance Manager — Finance — sofia.patel@example.invalid\n- Lucas Morgan — Security Analyst — IT Security — lucas.morgan@example.invalid\n- Emma Wilson — Engineering Manager — Engineering — emma.wilson@example.invalid\n\n## 3."
+  },
+  {
+    "query": "What should an employee do when reporting a security incident?",
+    "positive": "# Security Incident Response Procedure\n\nDocument ID: SEC-001\nCategory: Information Security\nDepartment: IT Security\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. What Is an Incident? A suspected incident includes lost company equipment, unexpected account activity, suspected credential exposure, malware alerts, or accidental disclosure of company information. ## 2.",
+    "negative": "Routing Questions\n- Annual leave, sick leave and onboarding questions: Human Resources. - Account access, VPN and equipment issues: IT Service Desk. - Expense claims, travel reimbursement and payslips: Finance or Payroll. - Suspected security incidents: IT Security. ## 4. Privacy\nThe names and reserved `.invalid` email addresses are fictional placeholders. Do not replace them with real personal information in the training corpus."
+  },
+  {
+    "query": "What should an employee do when reporting a security incident?",
+    "positive": "## 2. Immediate Actions\n- Report the suspected incident to the IT Security team through the Security Incident form or urgent Service Desk channel. - Include what happened, when it was noticed, and which systems may be affected. - Do not investigate beyond actions requested by IT Security. - Do not delete suspicious messages or files unless instructed. ## 3. Lost Device\nReport a lost or stolen company device immediately.",
+    "negative": "- IT Support processes approved requests within 2 business days. ## 3. Account Security\n- Multi-factor authentication (MFA) is mandatory. - Employees must not share their login credentials. - Access permissions are assigned according to job responsibilities. ## 4. Remote Access\nEmployees working remotely must connect through the corporate VPN. Instructions for VPN configuration are maintained in the VPN Setup Guide. ## 5. Contact\nFor technical assistance, contact the IT Service Desk."
+  },
+  {
+    "query": "What should an employee do when reporting a security incident?",
+    "positive": "## 3. Lost Device\nReport a lost or stolen company device immediately. IT Security may revoke sessions, disable access, or initiate remote device protection. ## 4. Confidentiality\nDo not discuss incident details in public channels or with people who are not involved in the response. ## 5. Follow-up\nIT Security coordinates containment, investigation, recovery and lessons learned. Employees must preserve relevant evidence and follow response instructions.",
+    "negative": "# New Employee Onboarding Guide\n\nDocument ID: HR-004\nCategory: Human Resources\nDepartment: HR\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Before the First Day\nHR creates the employee record and coordinates with the hiring manager. The manager submits required IT access and equipment requests. ## 2. First Day\n- Meet the manager and team. - Review the employee handbook and relevant policies. - Receive the company-managed laptop, if assigned. - Complete account activation and MFA setup."
+  },
+  {
+    "query": "How can an employee contact the IT support team?",
+    "positive": "# IT Service Desk Support Procedures\n\nDocument ID: IT-004\nCategory: IT Support\nDepartment: IT Operations\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. How to Contact Support\nEmployees should create a ticket through the IT Service Desk portal. Email may be used only if the portal is unavailable. ## 2. Required Ticket Information\nInclude:\n- A short, descriptive title. - The affected service or device. - What happened and what was expected. - Approximate time the issue began.",
+    "negative": "# Sick Leave Policy\n\nDocument ID: HR-003\nCategory: Human Resources\nDepartment: HR\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Purpose\nThis policy explains how employees report illness-related absence. ## 2. Notification\n- Employees who cannot work due to illness must notify their direct manager as soon as reasonably possible, preferably before the start of their scheduled workday. - The employee must also register the absence in the HR Portal."
+  },
+  {
+    "query": "How can an employee contact the IT support team?",
+    "positive": "- What happened and what was expected. - Approximate time the issue began. - Relevant error text or a screenshot with confidential information removed. Never include passwords, authentication codes, or unnecessary personal data. ## 3. Priority Guidance\n- P1 Critical: a major business service is unavailable for many users. - P2 High: a key function is unavailable and no reasonable workaround exists. - P3 Normal: an individual user is affected, or a workaround is available.",
+    "negative": "Таблицы, чаты и десятки вкладок браузера не складывались в единый\n\nВымышленная компания — тестовый документ Стр. 2\nмаршрут. Так родился первый прототип: простое веб-приложение, которое собирало\nпожелания участников и предлагало общий план. В 2019 году компания была официально зарегистрирована в Новоградске. Первый\nофис занимал одну комнату в бывшем здании типографии, а команда состояла из\nшести человек."
+  },
+  {
+    "query": "How can an employee contact the IT support team?",
+    "positive": "- P3 Normal: an individual user is affected, or a workaround is available. - P4 Low: a general question or minor request. ## 4. Initial Response Targets\n- P1: 30 minutes during supported service hours. - P2: 4 business hours. - P3: 1 business day. - P4: 3 business days. These are initial response targets, not guaranteed resolution times. ## 5. Escalation\nIf business impact increases, update the ticket and contact the service desk by the approved urgent channel.",
+    "negative": "- Any exception to the approved budget requires written manager approval before purchase. - Personal upgrades are not reimbursable. ## 3. During the Trip\nEmployees must retain itemized receipts for eligible expenses and follow local laws and company security requirements. ## 4. After the Trip\nSubmit the expense claim within 30 calendar days after the expense, following the Business Expense Reimbursement Policy. ## 5."
+  },
+  {
+    "query": "What information is available about company employees and departments?",
+    "positive": "Routing Questions\n- Annual leave, sick leave and onboarding questions: Human Resources. - Account access, VPN and equipment issues: IT Service Desk. - Expense claims, travel reimbursement and payslips: Finance or Payroll. - Suspected security incidents: IT Security. ## 4. Privacy\nThe names and reserved `.invalid` email addresses are fictional placeholders. Do not replace them with real personal information in the training corpus.",
+    "negative": "Вымышленная компания — тестовый документ Стр. 1\nООО «Звёздный Компас»Профиль компании · 2026\nО компании\n«Звёздный Компас» — вымышленная компания, разрабатывающая программное\nобеспечение для планирования путешествий и навигации в поездках. Основана в 2019\nгоду в несуществующем городе Новоградск. Миссия — сделать так, чтобы любое\nпутешествие начиналось с понятного маршрута."
+  },
+  {
+    "query": "How does a new employee get started at the company?",
+    "positive": "# New Employee Onboarding Guide\n\nDocument ID: HR-004\nCategory: Human Resources\nDepartment: HR\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. Before the First Day\nHR creates the employee record and coordinates with the hiring manager. The manager submits required IT access and equipment requests. ## 2. First Day\n- Meet the manager and team. - Review the employee handbook and relevant policies. - Receive the company-managed laptop, if assigned. - Complete account activation and MFA setup.",
+    "negative": "# Security Incident Response Procedure\n\nDocument ID: SEC-001\nCategory: Information Security\nDepartment: IT Security\nLast Updated: 2026-12-01\nVersion: 1.0\n\n## 1. What Is an Incident? A suspected incident includes lost company equipment, unexpected account activity, suspected credential exposure, malware alerts, or accidental disclosure of company information. ## 2."
+  },
+  {
+    "query": "How does a new employee get started at the company?",
+    "positive": "- Receive the company-managed laptop, if assigned. - Complete account activation and MFA setup. - Confirm access to required systems. ## 3. First Week\nThe manager explains role expectations, team communication practices, security responsibilities and the initial work plan. ## 4. Access Delays\nIf a required account or system is unavailable, submit an IT Service Desk ticket. The manager should identify business-critical access needs in the request. ## 5.",
+    "negative": "Для организаторов доступны общий чек-лист,\nразделение расходов и экспорт плана в календарь. Компас API — набор программных интерфейсов для партнёров. Он включает\nпостроение маршрутов, подбор мест, расчёт времени в пути и рекомендации по\nрасписанию. Среднее время ответа — менее 300 миллисекунд, а доступность сервиса в\n2025 году составила 99,95%. Для разработчиков предусмотрены песочница,\nбиблиотеки для основных языков и подробные примеры."
+  },
+  {
+    "query": "How does a new employee get started at the company?",
+    "positive": "The manager should identify business-critical access needs in the request. ## 5. Probation\nThe probation period and review dates are specified in the employee's offer or employment agreement. Remote-work eligibility is governed by the Remote Work Policy.",
+    "negative": "Сделать так, чтобы любое путешествие начиналось с понятного, гибкого и\nдостижимого маршрута, а планирование приносило радость, а не стресс. Видение. К 2030 году стать главным помощником путешественника в регионе: от\nвыбора направления до возвращения домой, на любом устройстве и даже без доступа\nк сети. Ценности компании:\n• Ясность. Мы объясняем, почему предлагаем именно такой маршрут, и не прячем\nкомпромиссы. • Забота о времени."
+  }
+]

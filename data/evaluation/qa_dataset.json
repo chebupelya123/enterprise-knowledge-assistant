@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How many days of annual vacation do employees receive?",
+    "relevant_sources": ["vacation_policy.md"],
+    "reference_answer": "Full-time employees receive 20 working days of annual paid leave per calendar year. Employees who work less than a full calendar year receive a prorated allowance."
+  },
+  {
+    "question": "Can employees work remotely?",
+    "relevant_sources": ["remote_work_policy.md"],
+    "reference_answer": "Employees who complete probation may apply for remote work with direct manager approval. Employees must use a company laptop and connect through the corporate VPN."
+  },
+  {
+    "question": "How should employees configure a VPN connection?",
+    "relevant_sources": ["vpn_setup.md"],
+    "reference_answer": "Use a company-managed laptop with an active corporate account and configured MFA. Install the VPN client from the IT software portal, connect to the gateway listed in the authenticated IT Portal, sign in, and complete MFA."
+  },
+  {
+    "question": "What are the company password security requirements?",
+    "relevant_sources": ["password_security.md"],
+    "reference_answer": "Passwords must be at least 14 characters, must not contain the employee name or company email, must not be reused across corporate and personal services, and must not be shared. MFA is mandatory for email, source control, VPN, and administrative systems."
+  },
+  {
+    "question": "How do employees request new equipment?",
+    "relevant_sources": ["equipment_request.md"],
+    "reference_answer": "Submit an Equipment Request in the IT Service Desk portal, select the equipment and explain the business need, then obtain manager approval. IT normally reviews a complete approved request within 3 business days."
+  },
+  {
+    "question": "How are business travel expenses reimbursed?",
+    "relevant_sources": ["business_travel.md", "expense_policy.md"],
+    "reference_answer": "Business travel must be approved before booking. Submit an expense claim through the Finance Portal within 30 calendar days, with an itemized receipt, business purpose, and project or cost-center code."
+  },
+  {
+    "question": "What should an employee do when reporting a security incident?",
+    "relevant_sources": ["incident_response.md"],
+    "reference_answer": "Report the suspected incident through the Security Incident form or urgent Service Desk channel. Include what happened, when it was noticed, and affected systems. Preserve evidence and do not investigate or delete files unless instructed."
+  },
+  {
+    "question": "How can an employee contact the IT support team?",
+    "relevant_sources": ["support_procedures.md"],
+    "reference_answer": "Create a ticket through the IT Service Desk portal. Email may be used only if the portal is unavailable. Include the affected service, what happened, the start time, and relevant error details with confidential information removed."
+  },
+  {
+    "question": "What information is available about company employees and departments?",
+    "relevant_sources": ["employee_directory.md"],
+    "reference_answer": "The training directory contains fictional placeholder people and departments. HR handles leave and onboarding, IT Service Desk handles access and equipment, Finance or Payroll handles expense and payslip questions, and IT Security handles suspected incidents."
+  },
+  {
+    "question": "How does a new employee get started at the company?",
+    "relevant_sources": ["onboarding_guide.md"],
+    "reference_answer": "Before the first day HR creates the employee record and the manager coordinates access and equipment. On the first day, review policies, activate the account, set up MFA, and confirm access to required systems."
+  }
+]
